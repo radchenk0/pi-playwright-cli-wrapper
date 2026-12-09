@@ -40,9 +40,9 @@ Per-OS differences are only in how the browser is launched and managed:
 ## Installing the package
 
 ```bash
-pi install git:github.com/<owner>/pi-playwright-cli-wrapper
+pi install git:github.com/radchenk0/pi-playwright-cli-wrapper
 # or locally
-pi install /Users/misha-radchenko/Skills/pi-playwright-cli-wrapper
+pi install /path/to/pi-playwright-cli-wrapper
 ```
 
 Then `/reload` in a pi session. Check: the `pi-playwright-cli-wrapper` skill is visible in the skill list.
