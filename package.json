@@ -1,0 +1,11 @@
+{
+  "name": "pi-playwright-cli-wrapper",
+  "version": "0.1.0",
+  "description": "Thin policy wrapper skill over playwright-cli: attach-first work in the user's live browser. The command reference is the official playwright-cli skill bundled with @playwright/cli.",
+  "keywords": ["pi-package"],
+  "author": "Misha Radchenko",
+  "license": "MIT",
+  "pi": {
+    "skills": ["./skills"]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "browser": {
+    "cdpTimeout": 0
+  }
+}
